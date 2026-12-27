@@ -1,12 +1,14 @@
 # Who is likely to report heart disease?
 
-**A model using 17 simple survey answers finds about three in four people who report heart disease, with about 30% fewer invitations than a rule based on age and sex** (95% interval 29% to 31%). Per 1,000 people, that is 271 invitations instead of 386.
+**A model using 17 simple survey answers finds about three in four people who report heart disease, with about 30% fewer invitations than a rule based on age and sex** (95% interval 29% to 31%). Per 1,000 people, that is 271 invitations instead of 386. You can explore the trade-off in a small [web app](https://heart-check-invitations.streamlit.app/).
 
 ![Precision and recall for three models, and predicted against observed rates](images/model_performance.png)
 
 > The model recognises people who already report heart disease. It does not predict who will develop it, and it is not a medical tool.
 
 ## The app
+
+**[Open the live app](https://heart-check-invitations.streamlit.app/)**
 
 Move the cut-off to see how many people are invited, how many cases are found, and which groups are missed. The app shows results for groups and does not estimate anyone's own risk.
 
