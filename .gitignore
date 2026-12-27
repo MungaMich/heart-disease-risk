@@ -1,0 +1,7 @@
+# Download the data from the link in data/README.md
+/data/*.csv
+
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
