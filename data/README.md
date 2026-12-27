@@ -7,3 +7,13 @@ Download `heart_2020_cleaned.csv` (23 MB) from [Zenodo](https://zenodo.org/recor
 - **Original source:** the CDC's [2020 Behavioral Risk Factor Surveillance System](https://www.cdc.gov/BRFSS/annual_data/annual_2020.html), a telephone survey of US adults.
 
 `HeartDisease` is "Yes" when a person reports ever having had coronary heart disease or a heart attack.
+
+## Later survey years
+
+`notebooks/later_survey_test.ipynb` needs three more files from the CDC, about 217 MB in total. Save the zip files in this folder without unpacking them:
+
+- [LLCP2020XPT.zip](https://www.cdc.gov/brfss/annual_data/2020/files/LLCP2020XPT.zip)
+- [LLCP2022XPT.zip](https://www.cdc.gov/brfss/annual_data/2022/files/LLCP2022XPT.zip)
+- [LLCP2025XPT.zip](https://www.cdc.gov/brfss/annual_data/2025/files/LLCP2025XPT.zip)
+
+Then run `python src/later_survey.py` from the project folder. It takes about a minute, needs a few GB of memory, and writes one `heart_<year>_from_cdc.csv` file per year. The rebuilt 2020 file has the same answers as the cleaned version above.
